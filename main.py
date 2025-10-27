@@ -492,7 +492,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-
-# Example 1: Basic facts
-input1 = "i lo .Brook. fatci i lo .coffee. fatci i lo pinxe cmavo lo steko lo .Brook. lo steko lo .coffee. lo steni i lo .X. pinxe lo .coffee."
-print(interpreter.process_input(input1))  # Output: .Brook.
